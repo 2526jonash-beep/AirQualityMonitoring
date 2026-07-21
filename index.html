@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Quality Monitoring</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌍 Air Quality Monitoring Dashboard</h1>
+
+<div class="form">
+
+<label>PPM Udara</label>
+<input type="number" id="ppm" placeholder="Masukkan PPM">
+
+<label>Kelembapan (%)</label>
+<input type="number" id="hum" placeholder="Masukkan Kelembapan">
+
+<button onclick="tambahData()">Simpan Data</button>
+
+</div>
+
+<div id="status" class="status">
+Menunggu Data...
+</div>
+
+<canvas id="grafik"></canvas>
+
+<h2>History Log</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Waktu</th>
+<th>PPM</th>
+<th>Kelembapan</th>
+<th>Status</th>
+</tr>
+
+</thead>
+
+<tbody id="history">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
